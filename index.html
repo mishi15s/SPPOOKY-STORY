@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spooky story</title>
+    <style>
+        body.dark{
+            background-color: black;color: white;
+        }
+    </style>
+</head>
+<body>
+   <h1>THE SPOOKY BASEMENT</h1> 
+   <p id="story">One night I was looking for my friend . We were playing in my basement , then  suddenly , he vanished !</p>
+   <p id="continue"></p>
+   <button onclick="change()">Change Screen Mode</button>
+   <div class="textentry">
+If you dare,type your name here <input type="text" id="name">
+   </div>
+   <button onclick="play()">DO NOT CLICK ME ! </button> <br>
+   <button onclick="showp()">CONTINUE THE STORY</button>
+   <script>
+    function change()
+    {
+        document.body.className="dark"
+    }
+    function play()
+    {
+var myname=document.getElementById("name").value;
+alert ("I told you not to do that "+myname+"!I will haunt you tonight")
+    }
+    function showp()
+{
+    document.getElementById("continue").innerHTML="When i started looking for my friend,I saw a really big black color hole on the wall . When I went closer,it sucked me "
+}
+   </script>
+</body>
+</html>
